@@ -2,8 +2,8 @@
  "protocol": "ripples/docs/predictions_v1.md",
  "registered": "2026-10-05T07:15:00Z",
  "registration_commit": "04b2ab1",
- "run": "2026-11-30",
- "checker_sha": "9bafc66",
+ "run": "2026-12-07",
+ "checker_sha": "0711440",
  "stopped": null,
  "scorer_notes": [
   "A wiki_level window is pending until the API has data through the window's end (unpublished days would otherwise read as zeros).",
@@ -409,8 +409,15 @@
    "claim": "Rantzen is named in at least one spoken contribution in the House of Commons or the House of Lords between Oct 6 and Nov 30, 2026.",
    "due": "2026-12-03",
    "confidence": 0.85,
-   "status": "pending",
-   "reason": "due 2026-12-03"
+   "status": "miss",
+   "verdict": "miss",
+   "scored_on": "2026-12-07",
+   "result": {
+    "total": 0,
+    "in_window": 0,
+    "found": [],
+    "record": false
+   }
   },
   {
    "id": "B2",
@@ -2392,10 +2399,10 @@
  "summary": {
   "move": {
    "hit": 5,
-   "miss": 1,
+   "miss": 2,
    "bust": 1,
    "void": 0,
-   "pending": 3
+   "pending": 2
   },
   "not move": {
    "hit": 5,
@@ -2411,7 +2418,7 @@
    "void": 0,
    "pending": 0
   },
-  "brier": 0.188,
-  "scored": 24
+  "brier": 0.21,
+  "scored": 25
  }
 }
